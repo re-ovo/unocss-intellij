@@ -13,7 +13,7 @@ plugins {
 }
 
 group = "me.rerere"
-version = "2.0.10"
+version = "2.0.11"
 
 repositories {
     mavenCentral()
